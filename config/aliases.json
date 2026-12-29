@@ -1,0 +1,30 @@
+{
+    "towns": {
+        "madras": "Chennai",
+        "nellai": "Tirunelveli",
+        "tiruppur": "Tirupur",
+        "trichy": "Trichy",
+        "tiruchirappalli": "Trichy",
+        "kovai": "Coimbatore",
+        "cbe": "Coimbatore",
+        "mdu": "Madurai",
+        "tanjore": "Thanjavur"
+    },
+    "statuses": {
+        "active": "Active",
+        "dormant": "Dormant",
+        "hold": "Hold",
+        "inactive": "Inactive"
+    },
+    "purposes": {
+        "routine": "Routine Visit",
+        "routine visit": "Routine Visit",
+        "followup": "Follow Up",
+        "follow up": "Follow Up",
+        "collection": "Collection",
+        "order": "Order",
+        "stock check": "Stock Check",
+        "complaint": "Complaint",
+        "new onboarding": "New Onboarding"
+    }
+}

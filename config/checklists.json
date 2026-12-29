@@ -1,0 +1,37 @@
+{
+    "Premium Reseller": [
+        "Review MoM flagship mix & attach rate",
+        "Verify Apple display & demo-unit compliance",
+        "Reconcile credit limit & collect overdue invoices",
+        "Align on upcoming launch/scheme allocation",
+        "Confirm next purchase order"
+    ],
+    "Mobile Specialist": [
+        "Compare last month vs. current run-rate",
+        "Check fast-moving SKU stock-outs on counter",
+        "Collect pending dues within credit days",
+        "Address margin or competitor pricing blocker",
+        "Lock in next week's replenishment order"
+    ],
+    "General Trade": [
+        "Review last billing & active Apple models stocked",
+        "Pitch current trade scheme or cash-discount slab",
+        "Collect overdue balance or confirm payment date",
+        "Identify single biggest reason for low pull-through",
+        "Confirm next order quantity"
+    ],
+    "Multi-Yard": [
+        "Review multi-branch billing consolidated vs. last month",
+        "Check branch-level stock transfer or allocation gaps",
+        "Reconcile central credit & pending settlement",
+        "Confirm promotional & visibility support needed",
+        "Secure consolidated next order"
+    ],
+    "default": [
+        "Review performance vs. last month",
+        "Identify primary sales blocker",
+        "Agree distributor support action",
+        "Collect pending dues",
+        "Confirm next order"
+    ]
+}

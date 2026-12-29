@@ -1,0 +1,9 @@
+{
+    "slipping_drop_pct": 30,
+    "dormant_months_without_billing": 2,
+    "max_realistic_visits_per_day": 12,
+    "min_gap_between_visits_mins": 5,
+    "shared_wall_distance_meters": 25,
+    "min_meaningful_duration_mins": 5,
+    "soft_geofence_radius_meters": 200
+}
