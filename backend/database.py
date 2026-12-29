@@ -1,8 +1,14 @@
+import os
 import sqlite3
+import tempfile
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DB_PATH = BASE_DIR / "backend" / "bdm_copilot.db"
+DB_PATH = (
+    Path(tempfile.gettempdir()) / "bdm_copilot.db"
+    if os.environ.get("VERCEL")
+    else BASE_DIR / "backend" / "bdm_copilot.db"
+)
 
 
 def get_connection():

@@ -1,4 +1,5 @@
 import json
+import os
 import uuid
 from contextlib import asynccontextmanager
 from datetime import datetime
@@ -12,14 +13,18 @@ from database import get_connection, init_db
 from ingest import DATA_DIR, ingest_all, load_config
 
 
-@asynccontextmanager
-async def lifespan(_app: FastAPI):
+def ensure_seeded():
     init_db()
     conn = get_connection()
     count = conn.execute("SELECT COUNT(*) FROM outlets").fetchone()[0]
     conn.close()
     if count == 0:
         ingest_all()
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    ensure_seeded()
     yield
 
 
@@ -260,6 +265,12 @@ async def upload_csv(file_key: str, file: UploadFile = File(...)):
     }
     if file_key not in valid_map:
         raise HTTPException(status_code=400, detail="Invalid file_key")
+
+    if os.environ.get("VERCEL"):
+        raise HTTPException(
+            status_code=501,
+            detail="CSV file uploads write to local disk and are disabled in the serverless Vercel demo. Run locally or via Docker to swap CSVs.",
+        )
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     target = DATA_DIR / valid_map[file_key]
